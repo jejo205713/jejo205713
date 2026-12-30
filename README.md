@@ -18,15 +18,15 @@
 
 ![Rainbow Line](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
 
-## 💫 **About Me:**
+## 💫 About Me
 
-- 🏫 I'm studying in SKCT'2027 , India.
-
-- 🎓 I'm in B.E Cybersecurity 3rd year.
-
-- 🌱 I’m working on Cyber-Physical Systems, specializing in secure IoT integration, AI-driven automation, and blockchain-based trust solutions.
-
-- 📫 How to reach me [**jejo205713@gmail.com**](mailto:jejo205713@gmail.com)
+- 🛡️ Cybersecurity Consultant | Offensive Security & VAPT Specialist.
+- 🔐 CEH Certified | Web, API, Network & Active Directory Security.
+- 🧠 AI/ML Security Researcher | IEEE & Wiley Published Author.
+- 🐧 Passionate about Linux, security engineering, and automation.
+- 🎙️ Cybersecurity Trainer & Technical Speaker.
+- 🎓 B.E. Cybersecurity | SKCT '27, India.
+- 📫 Reach me at [jejo205713@gmail.com](mailto:jejo205713@gmail.com)
 
 ---
 # 💻 Tech Stack:
